@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+.vscode/
+.apt_generated/
+anexos/*
+!anexos/.gitkeep
