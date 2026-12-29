@@ -1,4 +1,6 @@
+package pessoas;
 
+import excecoes.DadoInvalidoException;
 public class Cidadao{
     
     public Cidadao(String nome, String cpf, String estadoCivil, String genero, String profissao){
